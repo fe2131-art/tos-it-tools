@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the IT-Tools TOS 7 Docker application.
+# File name MUST be: it-tools.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools 是为 TerraMaster NAS 打造的开源开发者工具箱：在浏览器中提供 80 多种实用工具，包括令牌与密码生成、哈希与编码转换、JSON 与正则表达式测试、日期与网络计算等。基于 IT-Tools 官方容器镜像打包（GPL-3.0 许可证），单个容器即是完整安装，无需外部数据库。所有工具都在浏览器中本地运行，输入内容不会存储在 NAS 上；收藏与设置保存在浏览器的本地存储中，因此服务器端没有需要备份的数据。IT-Tools 没有内置登录：任何能访问该端口的人都可以使用这些工具，因此请仅在可信局域网中使用，不要暴露到局域网之外。"
+
+[zh-hk]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools 是為 TerraMaster NAS 打造的開源開發者工具箱：在瀏覽器中提供 80 多種實用工具，包括權杖與密碼生成、雜湊與編碼轉換、JSON 與正規表示式測試、日期與網路計算等。基於 IT-Tools 官方容器映像打包（GPL-3.0 授權），單個容器即是完整安裝，無需外部資料庫。所有工具都在瀏覽器中本地運行，輸入內容不會儲存在 NAS 上；收藏與設定保存在瀏覽器的本地儲存中，因此伺服器端沒有需要備份的資料。IT-Tools 沒有內置登入：任何能存取該連接埠的人都可以使用這些工具，因此請僅在可信區域網路中使用，不要暴露到區域網路之外。"
+
+[en-us]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools is an open-source toolbox for developers for your TerraMaster NAS: more than 80 handy tools in the browser, including token and password generators, hash and encoding converters, JSON and regex testers, and date and network calculators. Packaged from the official IT-Tools container image (GPL-3.0 license), a single container is a complete installation with no external database needed. Every tool runs locally in your browser and your input is not stored on the NAS; favorites and settings live in the browser's local storage, so there is no server-side data to back up. IT-Tools has no built-in login: anyone who can reach the port can use the tools, so use it only on a trusted LAN and do not expose it beyond the LAN."
+
+[ko-kr]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools는 TerraMaster NAS를 위한 오픈소스 개발자 도구 상자입니다. 토큰 및 비밀번호 생성기, 해시 및 인코딩 변환기, JSON 및 정규식 테스터, 날짜 및 네트워크 계산기 등 80가지 이상의 편리한 도구를 브라우저에서 제공합니다. IT-Tools 공식 컨테이너 이미지(GPL-3.0 라이선스)로 패키징되었으며 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. 모든 도구는 브라우저에서 로컬로 실행되며 입력 내용은 NAS에 저장되지 않습니다. 즐겨찾기와 설정은 브라우저의 로컬 스토리지에 저장되므로 서버 측에서 백업할 데이터가 없습니다. IT-Tools에는 내장 로그인이 없습니다. 포트에 접근할 수 있는 누구나 도구를 사용할 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 LAN 밖에 노출하지 마세요."
+
+[ja-jp]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools は TerraMaster NAS のためのオープンソースの開発者向けツールボックスです。トークン・パスワード生成、ハッシュ・文字コード変換、JSON・正規表現テスター、日付・ネットワーク計算など80以上の便利なツールをブラウザで使えます。IT-Tools 公式コンテナイメージ（GPL-3.0 ライセンス）でパッケージ化され、単一コンテナで完全なインストールとなり、外部データベースは不要です。すべてのツールはブラウザ内でローカルに実行され、入力内容が NAS に保存されることはありません。お気に入りと設定はブラウザのローカルストレージに保存されるため、サーバー側にバックアップすべきデータはありません。IT-Tools にはログイン機能がありません。ポートに到達できる誰でもツールを使えてしまうため、信頼できる LAN 内でのみ使用し、LAN 外へ公開しないでください。"
+
+[de-de]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools ist ein Open-Source-Werkzeugkasten für Entwickler für Ihr TerraMaster NAS: mehr als 80 praktische Tools im Browser, darunter Token- und Passwortgeneratoren, Hash- und Kodierungskonverter, JSON- und Regex-Tester sowie Datums- und Netzwerk-Rechner. Gepackt aus dem offiziellen IT-Tools-Container-Image (GPL-3.0-Lizenz) ist ein einzelner Container eine vollständige Installation ohne externe Datenbank. Jedes Tool läuft lokal in Ihrem Browser und Ihre Eingaben werden nicht auf dem NAS gespeichert; Favoriten und Einstellungen liegen im lokalen Speicher des Browsers, sodass es keine serverseitigen Daten zu sichern gibt. IT-Tools hat keine eingebaute Anmeldung: Jeder, der den Port erreicht, kann die Tools nutzen, verwenden Sie es daher nur in einem vertrauenswürdigen LAN und legen Sie es nicht außerhalb des LAN offen."
+
+[fr-fr]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools est une boîte à outils open source pour développeurs pour votre NAS TerraMaster : plus de 80 outils pratiques dans le navigateur, dont des générateurs de jetons et de mots de passe, des convertisseurs de hachage et d'encodage, des testeurs JSON et d'expressions régulières, et des calculateurs de dates et de réseau. Empaqueté à partir de l'image de conteneur officielle IT-Tools (licence GPL-3.0), un seul conteneur constitue une installation complète sans base de données externe. Chaque outil s'exécute localement dans votre navigateur et vos saisies ne sont pas stockées sur le NAS ; les favoris et les réglages vivent dans le stockage local du navigateur, il n'y a donc aucune donnée côté serveur à sauvegarder. IT-Tools n'a pas de connexion intégrée : toute personne pouvant atteindre le port peut utiliser les outils, utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez pas au-delà."
+
+[it-it]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools è una cassetta degli attrezzi open source per sviluppatori per il tuo NAS TerraMaster: più di 80 strumenti pratici nel browser, tra cui generatori di token e password, convertitori di hash e codifica, tester JSON e regex e calcolatori di date e rete. Pacchettizzato dall'immagine container ufficiale IT-Tools (licenza GPL-3.0), un singolo contenitore è un'installazione completa senza database esterno. Ogni strumento viene eseguito localmente nel browser e i tuoi input non sono archiviati sul NAS; preferiti e impostazioni vivono nella memoria locale del browser, quindi non ci sono dati lato server da salvare. IT-Tools non ha un accesso integrato: chiunque possa raggiungere la porta può usare gli strumenti, quindi usalo solo su una LAN affidabile e non esporlo oltre la LAN."
+
+[es-es]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools es una caja de herramientas de código abierto para desarrolladores para tu NAS TerraMaster: más de 80 herramientas prácticas en el navegador, incluidos generadores de tokens y contraseñas, conversores de hash y codificación, probadores de JSON y expresiones regulares, y calculadoras de fechas y redes. Empaquetado desde la imagen de contenedor oficial de IT-Tools (licencia GPL-3.0), un solo contenedor es una instalación completa sin base de datos externa. Cada herramienta se ejecuta localmente en tu navegador y tus datos no se guardan en el NAS; los favoritos y ajustes viven en el almacenamiento local del navegador, así que no hay datos del servidor que respaldar. IT-Tools no tiene inicio de sesión integrado: cualquiera que pueda llegar al puerto puede usar las herramientas, así que úsalo solo en una LAN de confianza y no lo expongas fuera de la LAN."
+
+[hu-hu]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "Az IT-Tools egy nyílt forráskódú fejlesztői eszközkészlet a TerraMaster NAS-hoz: több mint 80 hasznos eszköz a böngészőben, köztük token- és jelszógenerátorok, hash- és kódoláskonverterek, JSON- és regex-tesztelők, valamint dátum- és hálózatszámítók. A hivatalos IT-Tools konténerképből csomagolva (GPL-3.0 licenc) egyetlen konténer teljes telepítést ad külső adatbázis nélkül. Minden eszköz helyben, a böngészőben fut, és a bevitt adatok nem tárolódnak a NAS-on; a kedvencek és beállítások a böngésző helyi tárhelyén élnek, így nincs szerveroldali mentendő adat. Az IT-Tools-nak nincs beépített bejelentkezése: bárki, aki eléri a portot, használhatja az eszközöket, ezért csak megbízható LAN-on használja, és ne tegye elérhetővé a LAN-on kívül."
+
+[pl-pl]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools to otwartoźródłowy zestaw narzędzi dla programistów na Twój NAS TerraMaster: ponad 80 przydatnych narzędzi w przeglądarce, w tym generatory tokenów i haseł, konwertery hashy i kodowania, testery JSON i wyrażeń regularnych oraz kalkulatory dat i sieci. Spakowany z oficjalnego obrazu kontenera IT-Tools (licencja GPL-3.0), pojedynczy kontener to kompletna instalacja bez zewnętrznej bazy danych. Każde narzędzie działa lokalnie w przeglądarce, a Twoje dane nie są przechowywane na NAS; ulubione i ustawienia żyją w pamięci lokalnej przeglądarki, więc nie ma danych po stronie serwera do tworzenia kopii zapasowej. IT-Tools nie ma wbudowanego logowania: każdy, kto może dotrzeć do portu, może korzystać z narzędzi, więc używaj go tylko w zaufanej sieci LAN i nie wystawiaj poza LAN."
+
+[tr-tr]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools, TerraMaster NAS'ınız için açık kaynaklı bir geliştirici araç kutusudur: belirteç ve parola oluşturucular, karma ve kodlama dönüştürücüler, JSON ve regex test araçları ile tarih ve ağ hesaplayıcıları dahil 80'den fazla kullanışlı araç tarayıcıda sunulur. Resmi IT-Tools konteyner görüntüsünden paketlenmiştir (GPL-3.0 lisansı); tek bir konteyner, harici veritabanı gerektirmeyen eksiksiz bir kurulumdur. Her araç tarayıcınızda yerel olarak çalışır ve girdileriniz NAS'ta saklanmaz; favoriler ve ayarlar tarayıcının yerel depolamasında yaşar, bu yüzden yedeklenecek sunucu tarafı veri yoktur. IT-Tools'un yerleşik oturum açması yoktur: bağlantı noktasına ulaşabilen herkes araçları kullanabilir, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve LAN dışına açmayın."
+
+[ru-ru]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools — это набор инструментов с открытым исходным кодом для разработчиков для вашего TerraMaster NAS: более 80 удобных инструментов в браузере, включая генераторы токенов и паролей, конвертеры хэшей и кодировок, тестеры JSON и регулярных выражений, а также калькуляторы дат и сетей. Упаковано из официального образа контейнера IT-Tools (лицензия GPL-3.0); один контейнер — это полная установка без внешней базы данных. Каждый инструмент работает локально в вашем браузере, и ваши данные не хранятся на NAS; избранное и настройки живут в локальном хранилище браузера, поэтому серверных данных для резервного копирования нет. У IT-Tools нет встроенного входа: любой, кто может достичь порта, может пользоваться инструментами, поэтому используйте его только в доверенной локальной сети и не открывайте за её пределы."
+
+[pt-pt]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "O IT-Tools é uma caixa de ferramentas de código aberto para programadores para o seu NAS TerraMaster: mais de 80 ferramentas úteis no navegador, incluindo geradores de tokens e palavras-passe, conversores de hash e codificação, testadores de JSON e expressões regulares e calculadoras de datas e redes. Empacotado a partir da imagem de contentor oficial do IT-Tools (licença GPL-3.0), um único contentor é uma instalação completa sem base de dados externa. Cada ferramenta corre localmente no seu navegador e os seus dados não são guardados no NAS; favoritos e definições vivem no armazenamento local do navegador, pelo que não há dados do lado do servidor para cópia de segurança. O IT-Tools não tem início de sessão incorporado: qualquer pessoa que consiga chegar à porta pode usar as ferramentas, por isso use-o apenas numa LAN de confiança e não o exponha fora da LAN."
+
+[cs-cz]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools je open-source sada nástrojů pro vývojáře pro váš NAS TerraMaster: více než 80 užitečných nástrojů v prohlížeči, včetně generátorů tokenů a hesel, převodníků hashů a kódování, testerů JSON a regulárních výrazů a kalkulaček dat a sítí. Zabalený z oficiálního kontejnerového obrazu IT-Tools (licence GPL-3.0) je jediný kontejner kompletní instalací bez externí databáze. Každý nástroj běží lokálně ve vašem prohlížeči a vaše vstupy se na NAS neukládají; oblíbené položky a nastavení žijí v místním úložišti prohlížeče, takže na straně serveru nejsou žádná data k zálohování. IT-Tools nemá vestavěné přihlášení: kdokoli, kdo se dostane na port, může nástroje používat, proto jej používejte pouze v důvěryhodné síti LAN a nevystavujte jej mimo LAN."
+
+[da-dk]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools er en open source-værktøjskasse til udviklere til din TerraMaster NAS: mere end 80 nyttige værktøjer i browseren, herunder token- og adgangskodegeneratorer, hash- og kodningskonvertere, JSON- og regex-testere samt dato- og netværksberegnere. Pakket fra det officielle IT-Tools-containerbillede (GPL-3.0-licens) er en enkelt container en komplet installation uden ekstern database. Hvert værktøj kører lokalt i din browser, og dine indtastninger gemmes ikke på NAS'en; favoritter og indstillinger lever i browserens lokale lager, så der er ingen serverdata at sikkerhedskopiere. IT-Tools har ingen indbygget login: enhver, der kan nå porten, kan bruge værktøjerne, så brug det kun på et betroet LAN og eksponér det ikke uden for LAN'et."
+
+[nl-nl]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools is een open-source gereedschapskist voor ontwikkelaars voor uw TerraMaster NAS: meer dan 80 handige tools in de browser, waaronder token- en wachtwoordgeneratoren, hash- en coderingsconverters, JSON- en regex-testers en datum- en netwerkcalculators. Verpakt vanuit de officiële IT-Tools-containerimage (GPL-3.0-licentie) is één container een complete installatie zonder externe database. Elke tool draait lokaal in uw browser en uw invoer wordt niet op de NAS opgeslagen; favorieten en instellingen leven in de lokale opslag van de browser, dus er zijn geen servergegevens om te back-uppen. IT-Tools heeft geen ingebouwde login: iedereen die de poort kan bereiken, kan de tools gebruiken, gebruik het dus alleen op een vertrouwd LAN en stel het niet bloot buiten het LAN."
+
+[nb-no]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools er en åpen kildekode-verktøykasse for utviklere til din TerraMaster NAS: mer enn 80 nyttige verktøy i nettleseren, inkludert token- og passordgeneratorer, hash- og kodingskonverterere, JSON- og regex-testere og dato- og nettverkskalkulatorer. Pakket fra det offisielle IT-Tools-containerbildet (GPL-3.0-lisens) er én container en komplett installasjon uten ekstern database. Hvert verktøy kjører lokalt i nettleseren din, og inndataene dine lagres ikke på NAS-en; favoritter og innstillinger lever i nettleserens lokale lagring, så det er ingen serverdata å sikkerhetskopiere. IT-Tools har ingen innebygd pålogging: alle som kan nå porten, kan bruke verktøyene, så bruk det bare på et pålitelig LAN og ikke eksponer det utenfor LAN-et."
+
+[sv-se]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools är en verktygslåda med öppen källkod för utvecklare för din TerraMaster NAS: mer än 80 användbara verktyg i webbläsaren, inklusive token- och lösenordsgeneratorer, hash- och kodningskonverterare, JSON- och regex-testare samt datum- och nätverkskalkylatorer. Paketerad från den officiella IT-Tools-containerbilden (GPL-3.0-licens) är en enda container en komplett installation utan extern databas. Varje verktyg körs lokalt i din webbläsare och dina inmatningar lagras inte på NAS:en; favoriter och inställningar lever i webbläsarens lokala lagring, så det finns ingen serverdata att säkerhetskopiera. IT-Tools har ingen inbyggd inloggning: alla som kan nå porten kan använda verktygen, så använd det bara på ett pålitligt LAN och exponera det inte utanför LAN:et."
+
+[el-gr]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "Το IT-Tools είναι μια εργαλειοθήκη ανοιχτού κώδικα για προγραμματιστές για το TerraMaster NAS σας: περισσότερα από 80 χρήσιμα εργαλεία στο πρόγραμμα περιήγησης, συμπεριλαμβανομένων γεννητριών token και κωδικών πρόσβασης, μετατροπέων κατακερματισμού και κωδικοποίησης, δοκιμαστών JSON και κανονικών εκφράσεων και αριθμομηχανών ημερομηνιών και δικτύου. Συσκευασμένο από την επίσημη εικόνα κοντέινερ IT-Tools (άδεια GPL-3.0), ένα μόνο κοντέινερ είναι μια πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων. Κάθε εργαλείο εκτελείται τοπικά στο πρόγραμμα περιήγησής σας και τα δεδομένα σας δεν αποθηκεύονται στο NAS· τα αγαπημένα και οι ρυθμίσεις ζουν στην τοπική αποθήκευση του προγράμματος περιήγησης, οπότε δεν υπάρχουν δεδομένα διακομιστή για αντίγραφο ασφαλείας. Το IT-Tools δεν έχει ενσωματωμένη σύνδεση: όποιος μπορεί να φτάσει στη θύρα μπορεί να χρησιμοποιήσει τα εργαλεία, γι' αυτό χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε εκτός LAN."
+
+[ro-ro]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools este o trusă de instrumente open source pentru dezvoltatori pentru NAS-ul dvs. TerraMaster: peste 80 de instrumente utile în browser, inclusiv generatoare de tokenuri și parole, convertoare de hash și codificare, testere JSON și regex și calculatoare de date și rețele. Ambalat din imaginea oficială de container IT-Tools (licență GPL-3.0), un singur container este o instalare completă fără bază de date externă. Fiecare instrument rulează local în browserul dvs., iar datele introduse nu sunt stocate pe NAS; favoritele și setările trăiesc în stocarea locală a browserului, așa că nu există date pe server de salvat. IT-Tools nu are autentificare încorporată: oricine poate ajunge la port poate folosi instrumentele, așa că folosiți-l doar într-un LAN de încredere și nu îl expuneți în afara LAN-ului."
+
+[th-th]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools คือกล่องเครื่องมือโอเพนซอร์สสำหรับนักพัฒนาสำหรับ TerraMaster NAS ของคุณ: เครื่องมือที่มีประโยชน์มากกว่า 80 รายการในเบราว์เซอร์ รวมถึงตัวสร้างโทเค็นและรหัสผ่าน ตัวแปลงแฮชและการเข้ารหัส ตัวทดสอบ JSON และ regex และเครื่องคำนวณวันที่และเครือข่าย บรรจุจากอิมเมจคอนเทนเนอร์ IT-Tools อย่างเป็นทางการ (สัญญาอนุญาต GPL-3.0) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก เครื่องมือทุกตัวทำงานในเบราว์เซอร์ของคุณ และข้อมูลที่คุณป้อนจะไม่ถูกจัดเก็บบน NAS รายการโปรดและการตั้งค่าอยู่ในที่จัดเก็บในเครื่องของเบราว์เซอร์ จึงไม่มีข้อมูลฝั่งเซิร์ฟเวอร์ให้สำรอง IT-Tools ไม่มีการเข้าสู่ระบบในตัว: ใครก็ตามที่เข้าถึงพอร์ตได้สามารถใช้เครื่องมือได้ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดเผยออกนอก LAN"
+
+[vi-vn]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools là hộp công cụ mã nguồn mở dành cho nhà phát triển cho NAS TerraMaster của bạn: hơn 80 công cụ hữu ích trong trình duyệt, bao gồm trình tạo token và mật khẩu, bộ chuyển đổi hash và mã hóa, trình kiểm tra JSON và regex, cùng máy tính ngày tháng và mạng. Được đóng gói từ hình ảnh container IT-Tools chính thức (giấy phép GPL-3.0), một container duy nhất là bản cài đặt hoàn chỉnh mà không cần cơ sở dữ liệu bên ngoài. Mọi công cụ đều chạy cục bộ trong trình duyệt của bạn và dữ liệu nhập không được lưu trên NAS; mục yêu thích và cài đặt nằm trong bộ nhớ cục bộ của trình duyệt, vì vậy không có dữ liệu phía máy chủ để sao lưu. IT-Tools không có đăng nhập tích hợp: bất kỳ ai có thể truy cập cổng đều có thể dùng các công cụ, vì vậy chỉ dùng trong LAN đáng tin cậy và không phơi bày ra ngoài LAN."
+
+[id-id]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools adalah kotak alat sumber terbuka untuk pengembang untuk NAS TerraMaster Anda: lebih dari 80 alat praktis di browser, termasuk generator token dan kata sandi, konverter hash dan pengkodean, penguji JSON dan regex, serta kalkulator tanggal dan jaringan. Dikemas dari image kontainer resmi IT-Tools (lisensi GPL-3.0), satu kontainer adalah instalasi lengkap tanpa basis data eksternal. Setiap alat berjalan secara lokal di browser Anda dan masukan Anda tidak disimpan di NAS; favorit dan pengaturan hidup di penyimpanan lokal browser, jadi tidak ada data sisi server untuk dicadangkan. IT-Tools tidak memiliki login bawaan: siapa pun yang dapat mencapai port dapat menggunakan alatnya, jadi gunakan hanya di LAN tepercaya dan jangan mengeksposnya ke luar LAN."
+
+[ar-sa]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools هو صندوق أدوات مفتوح المصدر للمطورين لجهاز TerraMaster NAS الخاص بك: أكثر من 80 أداة مفيدة في المتصفح، بما في ذلك مولدات الرموز وكلمات المرور، ومحولات التجزئة والترميز، ومختبرات JSON والتعبيرات النمطية، وحاسبات التواريخ والشبكات. مُعبأ من صورة حاوية IT-Tools الرسمية (ترخيص GPL-3.0)، حاوية واحدة هي تثبيت كامل دون الحاجة إلى قاعدة بيانات خارجية. تعمل كل أداة محليًا في متصفحك ولا تُحفظ مدخلاتك على NAS؛ تعيش المفضلة والإعدادات في التخزين المحلي للمتصفح، لذا لا توجد بيانات على الخادم لنسخها احتياطيًا. لا يحتوي IT-Tools على تسجيل دخول مدمج: يمكن لأي شخص يصل إلى المنفذ استخدام الأدوات، لذا استخدمه فقط على شبكة محلية موثوقة ولا تعرّضه خارج الشبكة المحلية."
+
+[he-il]
+name = "IT-Tools"
+auth = "__PUBLISHER__"
+descript = "IT-Tools הוא ארגז כלים בקוד פתוח למפתחים עבור TerraMaster NAS שלך: יותר מ-80 כלים שימושיים בדפדפן, כולל מחוללי אסימונים וסיסמאות, ממירי גיבוב וקידוד, בודקי JSON וביטויים רגולריים ומחשבוני תאריכים ורשת. ארוז מתמונת המכולה הרשמית של IT-Tools (רישיון GPL-3.0), מכולה אחת היא התקנה מלאה ללא מסד נתונים חיצוני. כל כלי פועל מקומית בדפדפן שלך והקלט שלך אינו נשמר ב-NAS; המועדפים וההגדרות חיים באחסון המקומי של הדפדפן, כך שאין נתוני שרת לגבות. ל-IT-Tools אין כניסה מובנית: כל מי שיכול להגיע לפורט יכול להשתמש בכלים, לכן השתמש בו רק ברשת מקומית מהימנה ואל תחשוף אותו מחוץ לרשת המקומית."

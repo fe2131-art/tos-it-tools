@@ -1,0 +1,52 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official IT-Tools image, latest stable release
+    # 2024.10.22 (image tag 2024.10.22-7ca5933, the
+    # upstream calendar+commit versioning; a static
+    # Vue app served by nginx, GPL-3.0, port 80).
+    image: ghcr.io/corentinth/it-tools:2024.10.22-7ca5933
+    container_name: __APP_ID__
+    hostname: it-tools
+    restart: unless-stopped
+    # No volumes: IT-Tools is stateless on the server
+    # side. Every tool runs entirely in the browser;
+    # favorites and settings live in the browser's
+    # local storage, so the server keeps nothing to
+    # persist and there is no data folder to back up
+    # (same shape as draw.io #35). No external
+    # database is needed.
+    # Web interface only (nginx listens on port 80
+    # inside the container).
+    ports:
+      - "18134:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: override — the image is nginx:stable-
+    # alpine with its stock entrypoint (root master,
+    # unprivileged worker processes) and no User set.
+    # No command: override — the entrypoint plus Cmd
+    # (nginx -g "daemon off;") are exactly what the
+    # package wants. IT-Tools has no built-in login:
+    # anyone who can reach the port can use the tools,
+    # so the .lang says to use it only on a trusted
+    # LAN and not expose it beyond the LAN, in all 26
+    # languages. No account or fixed secret is
+    # packaged; tool input is processed in the
+    # browser and is not stored on the NAS.
+    healthcheck:
+      # The image ships no HEALTHCHECK; busybox wget
+      # is in the alpine base. Probe the served page
+      # on loopback; proxy variables are unset for
+      # this probe so they cannot divert it.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget -q -O /dev/null http://127.0.0.1:80/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+x-app-meta:
+  web:
+    port: 18134
+    protocol: http
