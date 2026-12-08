@@ -8,8 +8,8 @@ sidecar, for x86_64 and aarch64. The tar is built deterministically
 (fixed mtime/uid/gid, sorted names, gzip mtime 0), so rebuilding the
 same sources reproduces the submitted sha256 exactly:
 
-  x86_64  f21e00964c716fa44d60259710051822ab98dfd66193f13f6a6bc000c6759d8f
-  aarch64 ad1bbdd282cde871006b643a96baf56c5a4d68385cf942858f11634027797e7a
+  x86_64  8420d8b44b9824367c3d99a775e631d28abe4ab1a1be3f7f3878c4bb98c9b821
+  aarch64 26ea35e0a7d333c6a5e14665d5f592f25859bc3444e55a4b998a597c6c9e0f05
 
 Usage:
   python3 build_packages.py [--publisher "Developer Name"]

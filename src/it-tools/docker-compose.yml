@@ -6,7 +6,7 @@ services:
     # 2024.10.22 (image tag 2024.10.22-7ca5933, the
     # upstream calendar+commit versioning; a static
     # Vue app served by nginx, GPL-3.0, port 80).
-    image: ghcr.io/corentinth/it-tools:2024.10.22-7ca5933
+    image: corentinth/it-tools:2024.10.22-7ca5933
     container_name: __APP_ID__
     hostname: it-tools
     restart: unless-stopped
